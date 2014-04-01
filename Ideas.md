@@ -6,4 +6,5 @@ Please write below your ideas about kodility platform:
     * Python
     * Ruby
     * Java
+* Users could be vote for new features of platform.
 * ...
