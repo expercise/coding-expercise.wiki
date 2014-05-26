@@ -7,6 +7,5 @@ Please write below your ideas about kodility platform:
     * Ruby
     * Java
 * Users can vote for new features of platform.
-* ...
-
 * We can put buttons such as "Save And Go To Challenge" and "Save As Draft" to the challenge edit/save page and these buttons can be fixed while scrolling.
+* ...
