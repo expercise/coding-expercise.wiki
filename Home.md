@@ -1,4 +1,4 @@
-Welcome to the Kodility Wiki!
+Welcome to the expercise Wiki!
 
-* [Ideas](https://github.com/ufukuzun/kodility/wiki/Ideas)
-* [Mockups](https://github.com/ufukuzun/kodility/wiki/Mockups)
+* [Ideas](https://github.com/expercise/expercise/wiki/Ideas)
+* [Mockups](https://github.com/expercise/expercise/wiki/Mockups)
